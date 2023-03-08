@@ -13,6 +13,8 @@
 | 설명 | description | - |
 | 이미지 | image | - |
 
+Product의 상태는 `BOOKABLE`과 `UNBOOKABLE`의 상태를 갖는다 
+
 ## Reservation
 
 | 한글명 | 영문명 | 설명 |
@@ -24,6 +26,8 @@
 | 체크아웃 | check out | - |
 | 상태 | status | - |
 | 생성일시 | created at | - |
+
+Reservation은 체크아웃과 체크인의 시간차가 `2시간`이상이어야 한다
 
 ## User
 

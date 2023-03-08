@@ -1,14 +1,13 @@
 <ul>
-<li>[Home](https://github.com/Chanqun-Co/carsharing/wiki)</li>
-<li>[Event Storming](https://github.com/Chanqun-Co/carsharing/wiki/Event-Storming)</li>
+<li><a href="https://github.com/Chanqun-Co/carsharing/wiki">Home</a></li>
+<li><a href="https://github.com/Chanqun-Co/carsharing/wiki/Event-Storming">Event Storming</a></li>
 
 <li>
-[Domain Modeling](https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling)
-<ul>
-<li>[Product](https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling#product)</li>
-<li>[Reservation](https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling#reservation)</li>
-<li>[User](https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling#user)</li>
-</ul>
+   <a href="https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling">Domain Modeling</a>
+   <ul>
+      <li><a href="https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling#product">Product</a></li>
+      <li><a href="https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling#reservation">Reservation</a></li>
+      <li><a href="https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling#user">User</a></li>
+   </ul>
 </li>
-
 </ul>

@@ -8,12 +8,12 @@
 | 주행거리 | distance | - |
 | 대여료 | rental fee | - |
 | 차량번호 | license plate | - |
-| 상태 | status | - |
+| 상태 | status | 상품이 생성되면 심사과정 상태부터 예약가능 여부 싱태까지 표시한다. |
 | 지역 | region | - |
 | 설명 | description | - |
 | 이미지 | image | - |
 
-- Product의 상태는 `REGISTERED`(등록), `REJECTED`(거절), `AVAILABLE`(예약 가능)와 `UNAVAILABLE`(예약 불가능)의 상태를 갖는다.
+- Product의 상태는 `REGISTERED`(등록), `REJECTED`(거절), `AVAILABLE`(예약 가능)과 `UNAVAILABLE`(예약 불가능)의 상태를 갖는다.
   - 관리자는 `REGISTERED` 상태를 `AVAILABLE`로 상태를 변경 가능하다.
   - 관리자는 `REGISTERED` 상태를 `REJECTED`로 상태를 변경 가능하다.
   - 호스트는 `AVAILABLE` 상태를 `UNAVAILABLE`로 상태를 변경 가능하다.

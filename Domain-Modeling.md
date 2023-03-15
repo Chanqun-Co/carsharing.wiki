@@ -13,7 +13,7 @@
 | 설명 | description | - |
 | 이미지 | image | - |
 
-Product의 상태는 `BOOKABLE`과 `UNBOOKABLE`의 상태를 갖는다 
+Product의 상태는 `REGISTERED`, `REJECTED`, `AVAILABLE`와 `UNAVAILABLE`의 상태를 갖는다 
 
 ## Reservation
 

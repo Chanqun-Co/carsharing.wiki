@@ -13,7 +13,11 @@
 | 설명 | description | - |
 | 이미지 | image | - |
 
-- Product의 상태는 `REGISTERED`, `REJECTED`, `AVAILABLE`와 `UNAVAILABLE`의 상태를 갖는다 
+- Product의 상태는 `REGISTERED`(등록), `REJECTED`(거절), `AVAILABLE`(예약 가능)와 `UNAVAILABLE`(예약 불가능)의 상태를 갖는다.
+  - 관리자는 `REGISTERED` 상태를 `AVAILABLE`로 상태를 변경 가능하다.
+  - 관리자는 `REGISTERED` 상태를 `REJECTED`로 상태를 변경 가능하다.
+  - 호스트는 `AVAILABLE` 상태를 `UNAVAILABLE`로 상태를 변경 가능하다.
+  - 호스트는 `UNAVAILABLE` 상태를 `AVAILABLE`로 상태를 변경 가능하다.
 
 ## Reservation
 

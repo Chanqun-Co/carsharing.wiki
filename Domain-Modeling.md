@@ -13,7 +13,7 @@
 | 설명 | description | - |
 | 이미지 | image | - |
 
-Product의 상태는 `REGISTERED`, `REJECTED`, `AVAILABLE`와 `UNAVAILABLE`의 상태를 갖는다 
+- Product의 상태는 `REGISTERED`, `REJECTED`, `AVAILABLE`와 `UNAVAILABLE`의 상태를 갖는다 
 
 ## Reservation
 
@@ -27,7 +27,7 @@ Product의 상태는 `REGISTERED`, `REJECTED`, `AVAILABLE`와 `UNAVAILABLE`의 �
 | 상태 | status | - |
 | 생성일시 | created at | - |
 
-Reservation은 체크아웃과 체크인의 시간차가 `2시간`이상이어야 한다
+- Reservation은 체크아웃과 체크인의 시간차가 `2시간`이상이어야 한다
 
 ## User
 

@@ -47,13 +47,13 @@
 
 | 한글명 | 영문명 | 설명 |
 | ------ | ------ | ---- |
-| 상품 정보       | product       |      |
-| 예약       | reservation       |      |
-| 시작 시간       | startTime       |      |
-| 끝 시간       | endTime       |      |
-| 타입       | type       |      |
+| 상품 정보 | product | - |
+| 예약 | reservation | - |
+| 시작 시간| startTime | - |
+| 끝 시간| endTime | - |
+| 타입 | type | - |
 | 생성일시 | created at | - |
 
-1. RESERVED:  스케줄이 생성된다.
-2. BLOCKED: 
+1. RESERVED: 예약이 진행된후 스케줄이 생성된다.
+2. BLOCKED: 호스트가 상품에 대해 예약 불가 일자를 지정 한다.
 

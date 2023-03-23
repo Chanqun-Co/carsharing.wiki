@@ -13,7 +13,7 @@
 | 설명 | description | - |
 | 이미지 | image | - |
 
-- 상태는 `REGISTERED`(등록), `REJECTED`(거절), `AVAILABLE`(예약 가능)과 `UNAVAILABLE`(예약 불가능)의 상태를 갖는다.
+- 상태는 `REGISTERED`(등록), `REJECTED`(거절), `AVAILABLE`(예약 가능)과 `UNAVAILABLE`(예약 불가능)의 상태가 있다.
   - 관리자는 `REGISTERED` 상태를 `AVAILABLE`로 상태를 변경 가능하다.
   - 관리자는 `REGISTERED` 상태를 `REJECTED`로 상태를 변경 가능하다.
   - 호스트는 `AVAILABLE` 상태를 `UNAVAILABLE`로 상태를 변경 가능하다.
@@ -44,7 +44,7 @@
 | 생성일시 | created at | - |
 | 권한 | role | - |
 
-- 권한은 `HOST`(호스트), `GUEST`(게스트)를 가진다.
+- 권한은 `HOST`(호스트), `GUEST`(게스트)가 있다.
 
 ## Schedule (일정)
 
@@ -57,7 +57,7 @@
 | 타입 | type | 일정의 종류를 표시한다. |
 | 생성일시 | created at | - |
 
-- 타입은 `RESERVED`(예약된 일정)와 `BLOCKED`(예약 불가능 일정) 타입을 가진다.
+- 타입은 `RESERVED`(예약된 일정)와 `BLOCKED`(예약 불가능 일정) 타입이 있다.
   - 게스트가 예약을 하면 `RESERVED`타입의 일정이 생성된다.
   - 호스트가 상품에 대해 예약 불가 일자를 지정하면 `BLOCKED`타입의 일정이 생성된다.
 

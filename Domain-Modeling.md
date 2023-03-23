@@ -43,4 +43,17 @@
 | 지역 | region | - |
 | 생성일시 | created at | - |
 
+## Schedule
+
+| 한글명 | 영문명 | 설명 |
+| ------ | ------ | ---- |
+| 상품 정보       | product       |      |
+| 예약       | reservation       |      |
+| 시작 시간       | startTime       |      |
+| 끝 시간       | endTime       |      |
+| 타입       | type       |      |
+| 생성일시 | created at | - |
+
+1. RESERVED:  스케줄이 생성된다.
+2. BLOCKED: 
 

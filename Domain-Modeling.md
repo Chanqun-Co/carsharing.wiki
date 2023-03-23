@@ -8,7 +8,7 @@
 | 주행거리 | distance | - |
 | 대여료 | rental fee | - |
 | 차량번호 | license plate | - |
-| 상태 | status | 상품이 생성되면 심사과정 상태부터 예약가능 여부 싱태까지 표시한다. |
+| 상태 | status | 상품이 생성되면 심사과정 상태부터 예약가능 여부 상태까지 표시한다. |
 | 지역 | region | - |
 | 설명 | description | - |
 | 이미지 | image | - |

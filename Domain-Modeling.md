@@ -57,7 +57,7 @@
 | 예약 | reservation | - |
 | 시작 시간| startTime | - |
 | 끝 시간| endTime | - |
-| 타입 | type | 일정의 종류를 표시한다. |
+| 타입 | type | 일정의 타입을 표시한다. |
 | 생성일시 | created at | - |
 
 - 타입은 `RESERVED`(예약됨)와 `BLOCKED`(제한됨) 타입이 있다.

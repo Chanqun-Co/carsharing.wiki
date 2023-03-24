@@ -26,10 +26,12 @@
 | 호스트 | host | - |
 | 게스트 | guest | - |
 | 상품 정보 | product | - |
+| 일정 | Schedule | - |
 | 상태 | status | - |
 | 생성일시 | created at | - |
 
 - Reservation은 체크아웃과 체크인의 시간차가 `2시간`이상이어야 한다.
+- Reservation 객체를 통해 Schedule을 확인할 수 있다.
 
 ## User (유저)
 

@@ -2,16 +2,16 @@
 
 | 한글명 | 영문명 | 설명 |
 | --- | --- | --- |
-| 유저 | user | - |
-| 차량 모델 | car model | - |
-| 색상 | color | - |
+| 유저 | user | 상품을 등록한 호스트 |
+| 차량 모델 | car model | 상품의 세부 정보 |
+| 색상 | color | 차량의 색상 |
 | 주행거리 | distance | - |
-| 대여료 | rental fee | - |
+| 대여료 | rental fee | 상품 대여 요금 |
 | 차량번호 | license plate | - |
 | 상태 | status | 상품이 생성되면 심사과정 상태부터 예약가능 여부 상태까지 표시한다. |
 | 지역 | region | - |
 | 설명 | description | - |
-| 이미지 | image | - |
+| 이미지 | image | 상품의 이미지 |
 
 - 상태는 `REGISTERED`(등록), `REJECTED`(거절), `AVAILABLE`(예약 가능)과 `UNAVAILABLE`(예약 불가능)의 상태가 있다.
   - 관리자는 `REGISTERED` 상태를 `AVAILABLE`로 상태를 변경 가능하다.

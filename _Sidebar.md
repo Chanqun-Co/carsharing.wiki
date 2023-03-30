@@ -11,5 +11,4 @@
       <li><a href="https://github.com/Chanqun-Co/carsharing/wiki/Domain-Modeling#schedule-일정">Schedule</a></li>
    </ul>
 </li>
-<li><a href="https://github.com/Chanqun-Co/carsharing/wiki/wrongExample">잘못된 예시</a></li>
 </ul>

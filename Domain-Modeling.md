@@ -30,7 +30,7 @@
 | 상태 | status | - |
 | 생성일시 | created at | - |
 
-- 상태는 PENDING(승인 대기), APPROVED(승인), DISAPPROVED(거절), CANCELLATION_REQUEST(취소 요청), CANCELED(취소됨) 상태를 가지며
+- 상태는 `PENDING`(승인 대기), `APPROVED`(승인), `DISAPPROVED`(거절), `CANCELLATION_REQUEST`(취소 요청), `CANCELED`(취소됨) 상태를 가지며
   - 호스트는 `ENDING`(승인 대기) 상태를 `APPROVED`(승인), `DISAPPROVED`(거절)로 상태를 변경 가능하다.
   - 게스트는 `APPROVED`(승인) 상태를 `CANCELLATION_REQUEST`(취소 요청)로 상태를 변경 가능하다.
   - 호스트는 `CANCELLATION_REQUEST`(취소 요청) 상태를 `CANCELED`(취소됨)로 상태를 변경 가능하다.

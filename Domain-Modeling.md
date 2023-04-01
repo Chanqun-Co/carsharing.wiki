@@ -30,6 +30,11 @@
 | 상태 | status | - |
 | 생성일시 | created at | - |
 
+- 상태는 PENDING(승인 대기), APPROVED(승인), DISAPPROVED(거절), CANCELLATION_REQUEST(취소 요청), CANCELED(취소됨) 상태를 가지며
+  - ENDING(승인 대기) -> APPROVED(승인), DISAPPROVED(거절)
+  - APPROVED(승인) -> CANCELLATION_REQUEST(취소 요청)
+  - CANCELLATION_REQUEST(취소 요청) -> CANCELED(취소됨)
+
 ## User (유저)
 
 | 한글명 | 영문명 | 설명 |

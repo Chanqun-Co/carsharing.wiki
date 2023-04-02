@@ -43,6 +43,7 @@
 | 이름 | first name | - |
 | 성 | last name | - |
 | 생일 | birthday | - |
+| 권한 | role | - |
 | 상태 | status | - |
 | 지역 | region | - |
 | 생성일시 | created at | - |
